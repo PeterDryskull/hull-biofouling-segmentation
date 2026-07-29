@@ -30,6 +30,7 @@ data/**
 !data/**/*.log
 !data/**/summary.csv
 !data/diagnostics/stride_object_recall.csv
+!data/ood/*.csv
 
 # --------------------------------------------------------------------------- #
 # Thesis source stays local until submission.

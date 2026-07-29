@@ -1,0 +1,4 @@
+video,arm,fold,frames_scored,frames_any_macro,frames_macro_on_hull,median_cover_pct,mean_cover_pct,max_cover_pct
+GH012433,RGBr,2,5770,2711,2699,0.0,10.377,99.434
+GH012433,HSVr,2,5770,5555,5548,13.65,17.842,98.547
+GH012433,LABr,2,5770,3580,3579,2.635,7.734,59.459
