@@ -1,0 +1,287 @@
+[2026-07-26 02:13:14] === ablation start: 30 runs, 250 epochs, k=5 holdout-split ===
+[2026-07-26 02:13:14] [ 1/30] START _LABc_f0
+[2026-07-26 02:35:03] [ 1/30] OK _LABc_f0 in 21.8 min
+[2026-07-26 02:35:03] wrote data\ablation\summary.csv (1/30 runs parsed)
+[2026-07-26 02:35:03] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 02:35:03]   LAB-corr   test 0.549 +- 0.000  |  train 0.754  (n=1)
+[2026-07-26 02:35:03] [ 2/30] START _HSVc_f0
+[2026-07-26 02:57:09] [ 2/30] OK _HSVc_f0 in 22.1 min
+[2026-07-26 02:57:09] wrote data\ablation\summary.csv (2/30 runs parsed)
+[2026-07-26 02:57:09] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 02:57:09]   LAB-corr   test 0.549 +- 0.000  |  train 0.754  (n=1)
+[2026-07-26 02:57:09]   HSV-corr   test 0.595 +- 0.000  |  train 0.720  (n=1)
+[2026-07-26 02:57:09] [ 3/30] START _RGBc_f0
+[2026-07-26 03:19:01] [ 3/30] OK _RGBc_f0 in 21.9 min
+[2026-07-26 03:19:01] wrote data\ablation\summary.csv (3/30 runs parsed)
+[2026-07-26 03:19:01] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 03:19:01]   LAB-corr   test 0.549 +- 0.000  |  train 0.754  (n=1)
+[2026-07-26 03:19:01]   HSV-corr   test 0.595 +- 0.000  |  train 0.720  (n=1)
+[2026-07-26 03:19:01]   RGB-corr   test 0.603 +- 0.000  |  train 0.721  (n=1)
+[2026-07-26 03:19:01] [ 4/30] START _LABr_f0
+[2026-07-26 03:40:16] [ 4/30] OK _LABr_f0 in 21.3 min
+[2026-07-26 03:40:16] wrote data\ablation\summary.csv (4/30 runs parsed)
+[2026-07-26 03:40:16] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 03:40:16]   LAB-corr   test 0.549 +- 0.000  |  train 0.754  (n=1)
+[2026-07-26 03:40:16]   HSV-corr   test 0.595 +- 0.000  |  train 0.720  (n=1)
+[2026-07-26 03:40:16]   RGB-corr   test 0.603 +- 0.000  |  train 0.721  (n=1)
+[2026-07-26 03:40:16]   LAB-raw    test 0.651 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 03:40:16] [ 5/30] START _HSVr_f0
+[2026-07-26 04:01:20] [ 5/30] OK _HSVr_f0 in 21.1 min
+[2026-07-26 04:01:20] wrote data\ablation\summary.csv (5/30 runs parsed)
+[2026-07-26 04:01:20] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 04:01:20]   LAB-corr   test 0.549 +- 0.000  |  train 0.754  (n=1)
+[2026-07-26 04:01:20]   HSV-corr   test 0.595 +- 0.000  |  train 0.720  (n=1)
+[2026-07-26 04:01:20]   RGB-corr   test 0.603 +- 0.000  |  train 0.721  (n=1)
+[2026-07-26 04:01:20]   LAB-raw    test 0.651 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 04:01:20]   HSV-raw    test 0.583 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 04:01:20] [ 6/30] START _RGBr_f0
+[2026-07-26 04:22:26] [ 6/30] OK _RGBr_f0 in 21.1 min
+[2026-07-26 04:22:26] wrote data\ablation\summary.csv (6/30 runs parsed)
+[2026-07-26 04:22:26] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 04:22:26]   LAB-corr   test 0.549 +- 0.000  |  train 0.754  (n=1)
+[2026-07-26 04:22:26]   HSV-corr   test 0.595 +- 0.000  |  train 0.720  (n=1)
+[2026-07-26 04:22:26]   RGB-corr   test 0.603 +- 0.000  |  train 0.721  (n=1)
+[2026-07-26 04:22:26]   LAB-raw    test 0.651 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 04:22:26]   HSV-raw    test 0.583 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 04:22:26]   RGB-raw    test 0.605 +- 0.000  |  train 0.732  (n=1)
+[2026-07-26 04:22:26] [ 7/30] START _LABc_f1
+[2026-07-26 04:44:07] [ 7/30] OK _LABc_f1 in 21.7 min
+[2026-07-26 04:44:07] wrote data\ablation\summary.csv (7/30 runs parsed)
+[2026-07-26 04:44:07] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 04:44:07]   LAB-corr   test 0.598 +- 0.069  |  train 0.740  (n=2)
+[2026-07-26 04:44:07]   HSV-corr   test 0.595 +- 0.000  |  train 0.720  (n=1)
+[2026-07-26 04:44:07]   RGB-corr   test 0.603 +- 0.000  |  train 0.721  (n=1)
+[2026-07-26 04:44:07]   LAB-raw    test 0.651 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 04:44:07]   HSV-raw    test 0.583 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 04:44:07]   RGB-raw    test 0.605 +- 0.000  |  train 0.732  (n=1)
+[2026-07-26 04:44:07] [ 8/30] START _HSVc_f1
+[2026-07-26 05:05:46] [ 8/30] OK _HSVc_f1 in 21.7 min
+[2026-07-26 05:05:46] wrote data\ablation\summary.csv (8/30 runs parsed)
+[2026-07-26 05:05:46] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 05:05:46]   LAB-corr   test 0.598 +- 0.069  |  train 0.740  (n=2)
+[2026-07-26 05:05:46]   HSV-corr   test 0.585 +- 0.014  |  train 0.706  (n=2)
+[2026-07-26 05:05:46]   RGB-corr   test 0.603 +- 0.000  |  train 0.721  (n=1)
+[2026-07-26 05:05:46]   LAB-raw    test 0.651 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 05:05:46]   HSV-raw    test 0.583 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 05:05:46]   RGB-raw    test 0.605 +- 0.000  |  train 0.732  (n=1)
+[2026-07-26 05:05:46] [ 9/30] START _RGBc_f1
+[2026-07-26 05:27:25] [ 9/30] OK _RGBc_f1 in 21.6 min
+[2026-07-26 05:27:25] wrote data\ablation\summary.csv (9/30 runs parsed)
+[2026-07-26 05:27:25] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 05:27:25]   LAB-corr   test 0.598 +- 0.069  |  train 0.740  (n=2)
+[2026-07-26 05:27:25]   HSV-corr   test 0.585 +- 0.014  |  train 0.706  (n=2)
+[2026-07-26 05:27:25]   RGB-corr   test 0.629 +- 0.036  |  train 0.730  (n=2)
+[2026-07-26 05:27:25]   LAB-raw    test 0.651 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 05:27:25]   HSV-raw    test 0.583 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 05:27:25]   RGB-raw    test 0.605 +- 0.000  |  train 0.732  (n=1)
+[2026-07-26 05:27:25] [10/30] START _LABr_f1
+[2026-07-26 05:48:29] [10/30] OK _LABr_f1 in 21.1 min
+[2026-07-26 05:48:29] wrote data\ablation\summary.csv (10/30 runs parsed)
+[2026-07-26 05:48:29] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 05:48:29]   LAB-corr   test 0.598 +- 0.069  |  train 0.740  (n=2)
+[2026-07-26 05:48:29]   HSV-corr   test 0.585 +- 0.014  |  train 0.706  (n=2)
+[2026-07-26 05:48:29]   RGB-corr   test 0.629 +- 0.036  |  train 0.730  (n=2)
+[2026-07-26 05:48:29]   LAB-raw    test 0.637 +- 0.021  |  train 0.739  (n=2)
+[2026-07-26 05:48:29]   HSV-raw    test 0.583 +- 0.000  |  train 0.730  (n=1)
+[2026-07-26 05:48:29]   RGB-raw    test 0.605 +- 0.000  |  train 0.732  (n=1)
+[2026-07-26 05:48:29] [11/30] START _HSVr_f1
+[2026-07-26 06:09:33] [11/30] OK _HSVr_f1 in 21.1 min
+[2026-07-26 06:09:33] wrote data\ablation\summary.csv (11/30 runs parsed)
+[2026-07-26 06:09:33] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 06:09:33]   LAB-corr   test 0.598 +- 0.069  |  train 0.740  (n=2)
+[2026-07-26 06:09:33]   HSV-corr   test 0.585 +- 0.014  |  train 0.706  (n=2)
+[2026-07-26 06:09:33]   RGB-corr   test 0.629 +- 0.036  |  train 0.730  (n=2)
+[2026-07-26 06:09:33]   LAB-raw    test 0.637 +- 0.021  |  train 0.739  (n=2)
+[2026-07-26 06:09:33]   HSV-raw    test 0.609 +- 0.036  |  train 0.705  (n=2)
+[2026-07-26 06:09:33]   RGB-raw    test 0.605 +- 0.000  |  train 0.732  (n=1)
+[2026-07-26 06:09:33] [12/30] START _RGBr_f1
+[2026-07-26 06:30:37] [12/30] OK _RGBr_f1 in 21.1 min
+[2026-07-26 06:30:37] wrote data\ablation\summary.csv (12/30 runs parsed)
+[2026-07-26 06:30:37] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 06:30:37]   LAB-corr   test 0.598 +- 0.069  |  train 0.740  (n=2)
+[2026-07-26 06:30:37]   HSV-corr   test 0.585 +- 0.014  |  train 0.706  (n=2)
+[2026-07-26 06:30:37]   RGB-corr   test 0.629 +- 0.036  |  train 0.730  (n=2)
+[2026-07-26 06:30:37]   LAB-raw    test 0.637 +- 0.021  |  train 0.739  (n=2)
+[2026-07-26 06:30:37]   HSV-raw    test 0.609 +- 0.036  |  train 0.705  (n=2)
+[2026-07-26 06:30:37]   RGB-raw    test 0.652 +- 0.066  |  train 0.732  (n=2)
+[2026-07-26 06:30:37] [13/30] START _LABc_f2
+[2026-07-26 06:52:24] [13/30] OK _LABc_f2 in 21.8 min
+[2026-07-26 06:52:25] wrote data\ablation\summary.csv (13/30 runs parsed)
+[2026-07-26 06:52:25] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 06:52:25]   LAB-corr   test 0.603 +- 0.050  |  train 0.748  (n=3)
+[2026-07-26 06:52:25]   HSV-corr   test 0.585 +- 0.014  |  train 0.706  (n=2)
+[2026-07-26 06:52:25]   RGB-corr   test 0.629 +- 0.036  |  train 0.730  (n=2)
+[2026-07-26 06:52:25]   LAB-raw    test 0.637 +- 0.021  |  train 0.739  (n=2)
+[2026-07-26 06:52:25]   HSV-raw    test 0.609 +- 0.036  |  train 0.705  (n=2)
+[2026-07-26 06:52:25]   RGB-raw    test 0.652 +- 0.066  |  train 0.732  (n=2)
+[2026-07-26 06:52:25] [14/30] START _HSVc_f2
+[2026-07-26 07:14:14] [14/30] OK _HSVc_f2 in 21.8 min
+[2026-07-26 07:14:14] wrote data\ablation\summary.csv (14/30 runs parsed)
+[2026-07-26 07:14:14] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 07:14:14]   LAB-corr   test 0.603 +- 0.050  |  train 0.748  (n=3)
+[2026-07-26 07:14:14]   HSV-corr   test 0.591 +- 0.015  |  train 0.704  (n=3)
+[2026-07-26 07:14:14]   RGB-corr   test 0.629 +- 0.036  |  train 0.730  (n=2)
+[2026-07-26 07:14:14]   LAB-raw    test 0.637 +- 0.021  |  train 0.739  (n=2)
+[2026-07-26 07:14:14]   HSV-raw    test 0.609 +- 0.036  |  train 0.705  (n=2)
+[2026-07-26 07:14:14]   RGB-raw    test 0.652 +- 0.066  |  train 0.732  (n=2)
+[2026-07-26 07:14:14] [15/30] START _RGBc_f2
+[2026-07-26 07:36:01] [15/30] OK _RGBc_f2 in 21.8 min
+[2026-07-26 07:36:01] wrote data\ablation\summary.csv (15/30 runs parsed)
+[2026-07-26 07:36:01] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 07:36:01]   LAB-corr   test 0.603 +- 0.050  |  train 0.748  (n=3)
+[2026-07-26 07:36:01]   HSV-corr   test 0.591 +- 0.015  |  train 0.704  (n=3)
+[2026-07-26 07:36:01]   RGB-corr   test 0.624 +- 0.027  |  train 0.729  (n=3)
+[2026-07-26 07:36:01]   LAB-raw    test 0.637 +- 0.021  |  train 0.739  (n=2)
+[2026-07-26 07:36:01]   HSV-raw    test 0.609 +- 0.036  |  train 0.705  (n=2)
+[2026-07-26 07:36:01]   RGB-raw    test 0.652 +- 0.066  |  train 0.732  (n=2)
+[2026-07-26 07:36:01] [16/30] START _LABr_f2
+[2026-07-26 07:57:15] [16/30] OK _LABr_f2 in 21.2 min
+[2026-07-26 07:57:15] wrote data\ablation\summary.csv (16/30 runs parsed)
+[2026-07-26 07:57:15] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 07:57:15]   LAB-corr   test 0.603 +- 0.050  |  train 0.748  (n=3)
+[2026-07-26 07:57:15]   HSV-corr   test 0.591 +- 0.015  |  train 0.704  (n=3)
+[2026-07-26 07:57:15]   RGB-corr   test 0.624 +- 0.027  |  train 0.729  (n=3)
+[2026-07-26 07:57:15]   LAB-raw    test 0.627 +- 0.022  |  train 0.736  (n=3)
+[2026-07-26 07:57:15]   HSV-raw    test 0.609 +- 0.036  |  train 0.705  (n=2)
+[2026-07-26 07:57:15]   RGB-raw    test 0.652 +- 0.066  |  train 0.732  (n=2)
+[2026-07-26 07:57:15] [17/30] START _HSVr_f2
+[2026-07-26 08:18:28] [17/30] OK _HSVr_f2 in 21.2 min
+[2026-07-26 08:18:28] wrote data\ablation\summary.csv (17/30 runs parsed)
+[2026-07-26 08:18:28] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 08:18:28]   LAB-corr   test 0.603 +- 0.050  |  train 0.748  (n=3)
+[2026-07-26 08:18:28]   HSV-corr   test 0.591 +- 0.015  |  train 0.704  (n=3)
+[2026-07-26 08:18:28]   RGB-corr   test 0.624 +- 0.027  |  train 0.729  (n=3)
+[2026-07-26 08:18:28]   LAB-raw    test 0.627 +- 0.022  |  train 0.736  (n=3)
+[2026-07-26 08:18:28]   HSV-raw    test 0.603 +- 0.027  |  train 0.703  (n=3)
+[2026-07-26 08:18:28]   RGB-raw    test 0.652 +- 0.066  |  train 0.732  (n=2)
+[2026-07-26 08:18:28] [18/30] START _RGBr_f2
+[2026-07-26 08:39:41] [18/30] OK _RGBr_f2 in 21.2 min
+[2026-07-26 08:39:41] wrote data\ablation\summary.csv (18/30 runs parsed)
+[2026-07-26 08:39:41] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 08:39:41]   LAB-corr   test 0.603 +- 0.050  |  train 0.748  (n=3)
+[2026-07-26 08:39:41]   HSV-corr   test 0.591 +- 0.015  |  train 0.704  (n=3)
+[2026-07-26 08:39:41]   RGB-corr   test 0.624 +- 0.027  |  train 0.729  (n=3)
+[2026-07-26 08:39:41]   LAB-raw    test 0.627 +- 0.022  |  train 0.736  (n=3)
+[2026-07-26 08:39:41]   HSV-raw    test 0.603 +- 0.027  |  train 0.703  (n=3)
+[2026-07-26 08:39:41]   RGB-raw    test 0.644 +- 0.049  |  train 0.738  (n=3)
+[2026-07-26 08:39:41] [19/30] START _LABc_f3
+[2026-07-26 09:01:08] [19/30] OK _LABc_f3 in 21.4 min
+[2026-07-26 09:01:08] wrote data\ablation\summary.csv (19/30 runs parsed)
+[2026-07-26 09:01:08] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 09:01:08]   LAB-corr   test 0.611 +- 0.044  |  train 0.748  (n=4)
+[2026-07-26 09:01:08]   HSV-corr   test 0.591 +- 0.015  |  train 0.704  (n=3)
+[2026-07-26 09:01:08]   RGB-corr   test 0.624 +- 0.027  |  train 0.729  (n=3)
+[2026-07-26 09:01:08]   LAB-raw    test 0.627 +- 0.022  |  train 0.736  (n=3)
+[2026-07-26 09:01:08]   HSV-raw    test 0.603 +- 0.027  |  train 0.703  (n=3)
+[2026-07-26 09:01:08]   RGB-raw    test 0.644 +- 0.049  |  train 0.738  (n=3)
+[2026-07-26 09:01:08] [20/30] START _HSVc_f3
+[2026-07-26 09:22:35] [20/30] OK _HSVc_f3 in 21.5 min
+[2026-07-26 09:22:35] wrote data\ablation\summary.csv (20/30 runs parsed)
+[2026-07-26 09:22:35] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 09:22:35]   LAB-corr   test 0.611 +- 0.044  |  train 0.748  (n=4)
+[2026-07-26 09:22:35]   HSV-corr   test 0.610 +- 0.039  |  train 0.706  (n=4)
+[2026-07-26 09:22:35]   RGB-corr   test 0.624 +- 0.027  |  train 0.729  (n=3)
+[2026-07-26 09:22:35]   LAB-raw    test 0.627 +- 0.022  |  train 0.736  (n=3)
+[2026-07-26 09:22:35]   HSV-raw    test 0.603 +- 0.027  |  train 0.703  (n=3)
+[2026-07-26 09:22:35]   RGB-raw    test 0.644 +- 0.049  |  train 0.738  (n=3)
+[2026-07-26 09:22:35] [21/30] START _RGBc_f3
+[2026-07-26 09:44:05] [21/30] OK _RGBc_f3 in 21.5 min
+[2026-07-26 09:44:05] wrote data\ablation\summary.csv (21/30 runs parsed)
+[2026-07-26 09:44:05] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 09:44:05]   LAB-corr   test 0.611 +- 0.044  |  train 0.748  (n=4)
+[2026-07-26 09:44:05]   HSV-corr   test 0.610 +- 0.039  |  train 0.706  (n=4)
+[2026-07-26 09:44:05]   RGB-corr   test 0.632 +- 0.027  |  train 0.727  (n=4)
+[2026-07-26 09:44:05]   LAB-raw    test 0.627 +- 0.022  |  train 0.736  (n=3)
+[2026-07-26 09:44:05]   HSV-raw    test 0.603 +- 0.027  |  train 0.703  (n=3)
+[2026-07-26 09:44:05]   RGB-raw    test 0.644 +- 0.049  |  train 0.738  (n=3)
+[2026-07-26 09:44:05] [22/30] START _LABr_f3
+[2026-07-26 10:04:58] [22/30] OK _LABr_f3 in 20.9 min
+[2026-07-26 10:04:58] wrote data\ablation\summary.csv (22/30 runs parsed)
+[2026-07-26 10:04:58] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 10:04:58]   LAB-corr   test 0.611 +- 0.044  |  train 0.748  (n=4)
+[2026-07-26 10:04:58]   HSV-corr   test 0.610 +- 0.039  |  train 0.706  (n=4)
+[2026-07-26 10:04:58]   RGB-corr   test 0.632 +- 0.027  |  train 0.727  (n=4)
+[2026-07-26 10:04:58]   LAB-raw    test 0.637 +- 0.027  |  train 0.741  (n=4)
+[2026-07-26 10:04:58]   HSV-raw    test 0.603 +- 0.027  |  train 0.703  (n=3)
+[2026-07-26 10:04:58]   RGB-raw    test 0.644 +- 0.049  |  train 0.738  (n=3)
+[2026-07-26 10:04:58] [23/30] START _HSVr_f3
+[2026-07-26 10:25:54] [23/30] OK _HSVr_f3 in 20.9 min
+[2026-07-26 10:25:54] wrote data\ablation\summary.csv (23/30 runs parsed)
+[2026-07-26 10:25:54] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 10:25:54]   LAB-corr   test 0.611 +- 0.044  |  train 0.748  (n=4)
+[2026-07-26 10:25:54]   HSV-corr   test 0.610 +- 0.039  |  train 0.706  (n=4)
+[2026-07-26 10:25:54]   RGB-corr   test 0.632 +- 0.027  |  train 0.727  (n=4)
+[2026-07-26 10:25:54]   LAB-raw    test 0.637 +- 0.027  |  train 0.741  (n=4)
+[2026-07-26 10:25:54]   HSV-raw    test 0.616 +- 0.035  |  train 0.708  (n=4)
+[2026-07-26 10:25:54]   RGB-raw    test 0.644 +- 0.049  |  train 0.738  (n=3)
+[2026-07-26 10:25:54] [24/30] START _RGBr_f3
+[2026-07-26 10:46:44] [24/30] OK _RGBr_f3 in 20.8 min
+[2026-07-26 10:46:44] wrote data\ablation\summary.csv (24/30 runs parsed)
+[2026-07-26 10:46:44] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 10:46:44]   LAB-corr   test 0.611 +- 0.044  |  train 0.748  (n=4)
+[2026-07-26 10:46:44]   HSV-corr   test 0.610 +- 0.039  |  train 0.706  (n=4)
+[2026-07-26 10:46:44]   RGB-corr   test 0.632 +- 0.027  |  train 0.727  (n=4)
+[2026-07-26 10:46:44]   LAB-raw    test 0.637 +- 0.027  |  train 0.741  (n=4)
+[2026-07-26 10:46:44]   HSV-raw    test 0.616 +- 0.035  |  train 0.708  (n=4)
+[2026-07-26 10:46:44]   RGB-raw    test 0.650 +- 0.042  |  train 0.739  (n=4)
+[2026-07-26 10:46:44] [25/30] START _LABc_f4
+[2026-07-26 11:08:26] [25/30] OK _LABc_f4 in 21.7 min
+[2026-07-26 11:08:26] wrote data\ablation\summary.csv (25/30 runs parsed)
+[2026-07-26 11:08:26] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 11:08:26]   LAB-corr   test 0.594 +- 0.054  |  train 0.742  (n=5)
+[2026-07-26 11:08:26]   HSV-corr   test 0.610 +- 0.039  |  train 0.706  (n=4)
+[2026-07-26 11:08:26]   RGB-corr   test 0.632 +- 0.027  |  train 0.727  (n=4)
+[2026-07-26 11:08:26]   LAB-raw    test 0.637 +- 0.027  |  train 0.741  (n=4)
+[2026-07-26 11:08:26]   HSV-raw    test 0.616 +- 0.035  |  train 0.708  (n=4)
+[2026-07-26 11:08:26]   RGB-raw    test 0.650 +- 0.042  |  train 0.739  (n=4)
+[2026-07-26 11:08:26] [26/30] START _HSVc_f4
+[2026-07-26 11:30:09] [26/30] OK _HSVc_f4 in 21.7 min
+[2026-07-26 11:30:09] wrote data\ablation\summary.csv (26/30 runs parsed)
+[2026-07-26 11:30:09] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 11:30:09]   LAB-corr   test 0.594 +- 0.054  |  train 0.742  (n=5)
+[2026-07-26 11:30:09]   HSV-corr   test 0.593 +- 0.051  |  train 0.701  (n=5)
+[2026-07-26 11:30:09]   RGB-corr   test 0.632 +- 0.027  |  train 0.727  (n=4)
+[2026-07-26 11:30:09]   LAB-raw    test 0.637 +- 0.027  |  train 0.741  (n=4)
+[2026-07-26 11:30:09]   HSV-raw    test 0.616 +- 0.035  |  train 0.708  (n=4)
+[2026-07-26 11:30:09]   RGB-raw    test 0.650 +- 0.042  |  train 0.739  (n=4)
+[2026-07-26 11:30:09] [27/30] START _RGBc_f4
+[2026-07-26 11:51:50] [27/30] OK _RGBc_f4 in 21.7 min
+[2026-07-26 11:51:50] wrote data\ablation\summary.csv (27/30 runs parsed)
+[2026-07-26 11:51:50] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 11:51:50]   LAB-corr   test 0.594 +- 0.054  |  train 0.742  (n=5)
+[2026-07-26 11:51:50]   HSV-corr   test 0.593 +- 0.051  |  train 0.701  (n=5)
+[2026-07-26 11:51:50]   RGB-corr   test 0.608 +- 0.058  |  train 0.727  (n=5)
+[2026-07-26 11:51:50]   LAB-raw    test 0.637 +- 0.027  |  train 0.741  (n=4)
+[2026-07-26 11:51:50]   HSV-raw    test 0.616 +- 0.035  |  train 0.708  (n=4)
+[2026-07-26 11:51:50]   RGB-raw    test 0.650 +- 0.042  |  train 0.739  (n=4)
+[2026-07-26 11:51:50] [28/30] START _LABr_f4
+[2026-07-26 12:12:59] [28/30] OK _LABr_f4 in 21.1 min
+[2026-07-26 12:12:59] wrote data\ablation\summary.csv (28/30 runs parsed)
+[2026-07-26 12:12:59] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 12:12:59]   LAB-corr   test 0.594 +- 0.054  |  train 0.742  (n=5)
+[2026-07-26 12:12:59]   HSV-corr   test 0.593 +- 0.051  |  train 0.701  (n=5)
+[2026-07-26 12:12:59]   RGB-corr   test 0.608 +- 0.058  |  train 0.727  (n=5)
+[2026-07-26 12:12:59]   LAB-raw    test 0.633 +- 0.025  |  train 0.738  (n=5)
+[2026-07-26 12:12:59]   HSV-raw    test 0.616 +- 0.035  |  train 0.708  (n=4)
+[2026-07-26 12:12:59]   RGB-raw    test 0.650 +- 0.042  |  train 0.739  (n=4)
+[2026-07-26 12:12:59] [29/30] START _HSVr_f4
+[2026-07-26 12:34:06] [29/30] OK _HSVr_f4 in 21.1 min
+[2026-07-26 12:34:07] wrote data\ablation\summary.csv (29/30 runs parsed)
+[2026-07-26 12:34:07] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 12:34:07]   LAB-corr   test 0.594 +- 0.054  |  train 0.742  (n=5)
+[2026-07-26 12:34:07]   HSV-corr   test 0.593 +- 0.051  |  train 0.701  (n=5)
+[2026-07-26 12:34:07]   RGB-corr   test 0.608 +- 0.058  |  train 0.727  (n=5)
+[2026-07-26 12:34:07]   LAB-raw    test 0.633 +- 0.025  |  train 0.738  (n=5)
+[2026-07-26 12:34:07]   HSV-raw    test 0.613 +- 0.031  |  train 0.713  (n=5)
+[2026-07-26 12:34:07]   RGB-raw    test 0.650 +- 0.042  |  train 0.739  (n=4)
+[2026-07-26 12:34:07] [30/30] START _RGBr_f4
+[2026-07-26 12:55:12] [30/30] OK _RGBr_f4 in 21.1 min
+[2026-07-26 12:55:12] wrote data\ablation\summary.csv (30/30 runs parsed)
+[2026-07-26 12:55:12] === per-arm macro IoU: TEST (mean +- sd) | TRAIN (mean, fit) ===
+[2026-07-26 12:55:12]   LAB-corr   test 0.594 +- 0.054  |  train 0.742  (n=5)
+[2026-07-26 12:55:12]   HSV-corr   test 0.593 +- 0.051  |  train 0.701  (n=5)
+[2026-07-26 12:55:12]   RGB-corr   test 0.608 +- 0.058  |  train 0.727  (n=5)
+[2026-07-26 12:55:12]   LAB-raw    test 0.633 +- 0.025  |  train 0.738  (n=5)
+[2026-07-26 12:55:12]   HSV-raw    test 0.613 +- 0.031  |  train 0.713  (n=5)
+[2026-07-26 12:55:12]   RGB-raw    test 0.641 +- 0.043  |  train 0.736  (n=5)
+[2026-07-26 12:55:12] === ablation done in 10.7 h ===

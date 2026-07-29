@@ -1,0 +1,36 @@
+﻿--all: training on ALL 416 labelled frames -- NO val, NO test.
+  !! LABELLING TOOL ONLY. There is no held-out score for this checkpoint;
+     never quote a number from it. Use the LOGO folds to report capability.
+
+train NORM_MEAN (0.535, 0.488, 0.51)  pos_weight (0.283, 4.458)
+loss: region=dice a=0.5 b=0.5 g=1.0  per_image=True  macro_focus_p=0.0
+
+ep   1  loss 0.9965
+ep   5  loss 0.7237
+ep  10  loss 0.7038
+ep  15  loss 0.6425
+ep  20  loss 0.6481
+ep  25  loss 0.5970
+ep  30  loss 0.5863
+ep  35  loss 0.5639
+ep  40  loss 0.5864
+ep  45  loss 0.5519
+ep  50  loss 0.5091
+ep  55  loss 0.4855
+ep  60  loss 0.4557
+ep  65  loss 0.4123
+ep  70  loss 0.3496
+ep  75  loss 0.3205
+ep  80  loss 0.2950
+ep  85  loss 0.2912
+ep  90  loss 0.2550
+ep  95  loss 0.2567
+ep 100  loss 0.2347
+ep 105  loss 0.2403
+ep 110  loss 0.2207
+ep 115  loss 0.2092
+ep 120  loss 0.2176
+
+saved last_prefill.pt -- 120 epochs on all 416 frames
+TRAIN-SET IoU (fit quality, NOT generalisation): ship 0.987  macro 0.738
+!! pre-annotation tool only -- no held-out score exists for this checkpoint.

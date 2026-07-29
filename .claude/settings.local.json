@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($v = \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\.venv\"; Get-ChildItem -Force $v | Select-Object Mode, Name; \"`n--- pyvenv.cfg ---\"; if \\(Test-Path \"$v\\\\pyvenv.cfg\"\\) { Get-Content \"$v\\\\pyvenv.cfg\" }; \"`n--- python version ---\"; if \\(Test-Path \"$v\\\\Scripts\\\\python.exe\"\\) { & \"$v\\\\Scripts\\\\python.exe\" --version })",
+      "PowerShell($py = \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\.venv\\\\Scripts\\\\python.exe\"; & $py --version; \"`n--- installed packages ---\"; & \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\.venv\\\\Scripts\\\\pip.exe\" list 2>$null)",
+      "PowerShell($py = \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\.venv\\\\Scripts\\\\python.exe\"; & $py \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\export_masks.py\")",
+      "PowerShell($py = \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\.venv\\\\Scripts\\\\python.exe\"; & $py \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\demo_run.py\" --epochs 35)",
+      "PowerShell($py = \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\.venv\\\\Scripts\\\\python.exe\"; & $py \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\predict_testset.py\")",
+      "Bash(.venv/Scripts/python.exe -)",
+      "Bash(start \"\" \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\data\\\\label_check.png\")",
+      "Bash(.venv/Scripts/python.exe preprocess.py)",
+      "Bash(start \"\" \"C:\\\\Users\\\\Peter\\\\Documents\\\\cv_project\\\\data\\\\aug_check.png\")",
+      "Bash(./.venv/Scripts/python.exe export_masks.py)",
+      "Bash(./.venv/Scripts/python.exe -c ' *)",
+      "Bash(grep -nE \"^#{2,3} |^\\\\*\\\\*2026-07-17\" CLAUDE.md)",
+      "Bash(./.venv/Scripts/python.exe -u threshold_sweep.py)",
+      "Bash(./.venv/Scripts/python.exe -u calibration_probe.py)",
+      "Bash(./.venv/Scripts/python.exe -u panels_at_threshold.py --thr 0.03)",
+      "Bash(./.venv/Scripts/python.exe -u -c ' *)",
+      "Bash(./.venv/Scripts/python.exe -u label_erosion_probe.py)"
+    ]
+  }
+}

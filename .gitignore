@@ -1,0 +1,42 @@
+# --------------------------------------------------------------------------- #
+# Environment and caches
+# --------------------------------------------------------------------------- #
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+
+# --------------------------------------------------------------------------- #
+# Model weights.  ~107 MB each and there are ~50 of them; GitHub hard-rejects
+# any single file over 100 MB. Checkpoints are reproducible from the code plus
+# the logged configuration, so they are regenerated, not distributed.
+# --------------------------------------------------------------------------- #
+*.pt
+*.npz
+
+# --------------------------------------------------------------------------- #
+# data/ is ~6 GB of checkpoints, panels and imagery, and its masks/manifest are
+# derived from Cawthron's photographs -- not ours to publish. So: ignore the
+# lot, then re-admit only the small plain-text RESULTS, which are the surviving
+# record of the reported numbers now that the checkpoints behind them are gone.
+#
+# `!data/**/` is what lets git descend into the subdirectories at all -- without
+# it an ignored directory is never walked and the un-ignore rules below never
+# get a chance to match.
+# --------------------------------------------------------------------------- #
+data/**
+!data/**/
+!data/*.log
+!data/**/*.log
+!data/**/summary.csv
+!data/diagnostics/stride_object_recall.csv
+
+# --------------------------------------------------------------------------- #
+# Thesis source stays local until submission.
+# --------------------------------------------------------------------------- #
+Thesis/
+
+# --------------------------------------------------------------------------- #
+# Scratch output
+# --------------------------------------------------------------------------- #
+saved_frame.png

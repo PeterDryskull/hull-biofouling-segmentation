@@ -1,0 +1,49 @@
+﻿grouped split by capture day, fold 3
+  train  282 frames   87 macro  [6-03,6-04,6-14]
+  val     44 frames   19 macro  [6-16]
+  test    77 frames   34 macro  [6-15]
+  checkpointing on VAL macro IoU; TEST is scored once at the end.
+
+train NORM_MEAN (0.538, 0.489, 0.514)  pos_weight (0.29, 4.532)
+loss: region=dice a=0.5 b=0.5 g=1.0  per_image=True  macro_focus_p=0.0
+
+ep   1  loss 1.0610  val_MACRO_IoU 0.281  val_ship_IoU 0.811  cov_MAE amodal 15.6  naive 17.3
+ep   5  loss 0.7694  val_MACRO_IoU 0.088  val_ship_IoU 0.935  cov_MAE amodal 6.0  naive 6.0
+ep  10  loss 0.7036  val_MACRO_IoU 0.121  val_ship_IoU 0.961  cov_MAE amodal 5.8  naive 5.8
+ep  15  loss 0.6895  val_MACRO_IoU 0.061  val_ship_IoU 0.966  cov_MAE amodal 9.0  naive 9.1
+ep  20  loss 0.6652  val_MACRO_IoU 0.475  val_ship_IoU 0.966  cov_MAE amodal 5.0  naive 5.1
+ep  25  loss 0.6133  val_MACRO_IoU 0.451  val_ship_IoU 0.970  cov_MAE amodal 5.5  naive 5.6
+ep  30  loss 0.6383  val_MACRO_IoU 0.366  val_ship_IoU 0.968  cov_MAE amodal 3.9  naive 4.0
+ep  35  loss 0.6413  val_MACRO_IoU 0.325  val_ship_IoU 0.967  cov_MAE amodal 10.8  naive 10.9
+ep  40  loss 0.5767  val_MACRO_IoU 0.414  val_ship_IoU 0.964  cov_MAE amodal 3.5  naive 3.5
+ep  45  loss 0.5605  val_MACRO_IoU 0.434  val_ship_IoU 0.964  cov_MAE amodal 3.6  naive 3.6
+ep  50  loss 0.5734  val_MACRO_IoU 0.408  val_ship_IoU 0.966  cov_MAE amodal 5.8  naive 6.0
+ep  55  loss 0.5185  val_MACRO_IoU 0.403  val_ship_IoU 0.968  cov_MAE amodal 3.9  naive 3.9
+ep  60  loss 0.5437  val_MACRO_IoU 0.418  val_ship_IoU 0.967  cov_MAE amodal 5.1  naive 5.1
+ep  65  loss 0.5051  val_MACRO_IoU 0.331  val_ship_IoU 0.980  cov_MAE amodal 4.3  naive 4.4
+ep  70  loss 0.5265  val_MACRO_IoU 0.446  val_ship_IoU 0.967  cov_MAE amodal 3.6  naive 3.7
+ep  75  loss 0.4987  val_MACRO_IoU 0.302  val_ship_IoU 0.957  cov_MAE amodal 6.1  naive 6.1
+ep  80  loss 0.5080  val_MACRO_IoU 0.428  val_ship_IoU 0.961  cov_MAE amodal 3.1  naive 3.1
+ep  85  loss 0.4534  val_MACRO_IoU 0.464  val_ship_IoU 0.969  cov_MAE amodal 3.4  naive 3.6
+ep  90  loss 0.4621  val_MACRO_IoU 0.409  val_ship_IoU 0.971  cov_MAE amodal 3.3  naive 3.4
+ep  95  loss 0.3969  val_MACRO_IoU 0.420  val_ship_IoU 0.968  cov_MAE amodal 3.0  naive 3.1
+ep 100  loss 0.3802  val_MACRO_IoU 0.517  val_ship_IoU 0.960  cov_MAE amodal 3.0  naive 3.1
+ep 105  loss 0.3668  val_MACRO_IoU 0.465  val_ship_IoU 0.969  cov_MAE amodal 3.2  naive 3.3
+ep 110  loss 0.3389  val_MACRO_IoU 0.329  val_ship_IoU 0.964  cov_MAE amodal 4.0  naive 4.0
+ep 115  loss 0.3190  val_MACRO_IoU 0.295  val_ship_IoU 0.962  cov_MAE amodal 4.0  naive 4.0
+ep 120  loss 0.3038  val_MACRO_IoU 0.454  val_ship_IoU 0.966  cov_MAE amodal 2.9  naive 2.9
+ep 125  loss 0.3023  val_MACRO_IoU 0.537  val_ship_IoU 0.968  cov_MAE amodal 3.4  naive 3.4
+ep 130  loss 0.2901  val_MACRO_IoU 0.474  val_ship_IoU 0.970  cov_MAE amodal 3.4  naive 3.5
+ep 135  loss 0.2800  val_MACRO_IoU 0.461  val_ship_IoU 0.966  cov_MAE amodal 3.1  naive 3.2
+ep 140  loss 0.3025  val_MACRO_IoU 0.481  val_ship_IoU 0.969  cov_MAE amodal 3.1  naive 3.2
+ep 145  loss 0.2824  val_MACRO_IoU 0.462  val_ship_IoU 0.971  cov_MAE amodal 3.3  naive 3.3
+ep 150  loss 0.3054  val_MACRO_IoU 0.490  val_ship_IoU 0.971  cov_MAE amodal 3.1  naive 3.2
+
+best VAL macro IoU 0.537 at epoch 125 (of 150)
+
+TEST (grouped, fold 3, ep 125)  MACRO_IoU 0.369  ship_IoU 0.980  cov_MAE amodal 2.55  naive 2.51
+  ^ report this once, as part of a mean +- sd over all folds.
+  ^ cov_MAE looks good when the model predicts almost nothing -- GT coverage
+    is ~0.2%. Never quote it without macro IoU beside it.
+wrote C:\Users\Peter\Documents\cv_project\data\heldout_curve_proof2.png
+wrote C:\Users\Peter\Documents\cv_project\data\test_predictions_proof2.png

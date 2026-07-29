@@ -1,0 +1,75 @@
+ARM  COLOUR_SPACE=HSV  PREPROCESS=True  (corrected)
+
+LOF/part-stratified split, fold 4 of 5 (near-dups pinned to train; held-out fold split val/test (80/10/10))
+  !! measures generalisation to new ships WITHIN surveyed conditions --
+     NOT comparable to the day-grouped numbers. Label it as its own result.
+  train  398 frames  188 macro  [6-03,6-04,6-14,6-15,6-16]
+  val     49 frames   23 macro  [6-03,6-04,6-14,6-15,6-16]
+  test    49 frames   23 macro  [6-03,6-04,6-14,6-15,6-16]
+  checkpointing on VAL macro IoU; TEST is scored once at the end.
+
+train NORM_MEAN (0.256, 0.318, 0.57)  pos_weight (0.299, 3.576)
+loss: region=dice a=0.5 b=0.5 g=1.0  per_image=True  macro_focus_p=0.0
+
+ep   1  loss 0.9835  val_MACRO_IoU 0.294  val_ship_IoU 0.879  train_MACRO_IoU 0.278  train_ship_IoU 0.900  cov_MAE amodal 24.4  naive 24.9
+ep   5  loss 0.7178  val_MACRO_IoU 0.439  val_ship_IoU 0.958  train_MACRO_IoU 0.475  train_ship_IoU 0.958  cov_MAE amodal 7.2  naive 7.2
+ep  10  loss 0.6351  val_MACRO_IoU 0.464  val_ship_IoU 0.968  train_MACRO_IoU 0.487  train_ship_IoU 0.967  cov_MAE amodal 7.5  naive 7.6
+ep  15  loss 0.6319  val_MACRO_IoU 0.476  val_ship_IoU 0.959  train_MACRO_IoU 0.496  train_ship_IoU 0.960  cov_MAE amodal 8.9  naive 8.9
+ep  20  loss 0.6242  val_MACRO_IoU 0.462  val_ship_IoU 0.964  train_MACRO_IoU 0.465  train_ship_IoU 0.966  cov_MAE amodal 9.4  naive 9.3
+ep  25  loss 0.5663  val_MACRO_IoU 0.503  val_ship_IoU 0.957  train_MACRO_IoU 0.539  train_ship_IoU 0.948  cov_MAE amodal 7.0  naive 7.5
+ep  30  loss 0.5657  val_MACRO_IoU 0.497  val_ship_IoU 0.948  train_MACRO_IoU 0.621  train_ship_IoU 0.963  cov_MAE amodal 5.6  naive 5.5
+ep  35  loss 0.5358  val_MACRO_IoU 0.559  val_ship_IoU 0.970  train_MACRO_IoU 0.617  train_ship_IoU 0.971  cov_MAE amodal 5.9  naive 5.9
+ep  40  loss 0.5238  val_MACRO_IoU 0.528  val_ship_IoU 0.974  train_MACRO_IoU 0.648  train_ship_IoU 0.971  cov_MAE amodal 5.9  naive 5.9
+ep  45  loss 0.4994  val_MACRO_IoU 0.544  val_ship_IoU 0.976  train_MACRO_IoU 0.657  train_ship_IoU 0.979  cov_MAE amodal 5.2  naive 5.1
+ep  50  loss 0.5722  val_MACRO_IoU 0.479  val_ship_IoU 0.969  train_MACRO_IoU 0.459  train_ship_IoU 0.967  cov_MAE amodal 9.1  naive 9.0
+ep  55  loss 0.4965  val_MACRO_IoU 0.436  val_ship_IoU 0.958  train_MACRO_IoU 0.606  train_ship_IoU 0.967  cov_MAE amodal 8.2  naive 8.0
+ep  60  loss 0.4279  val_MACRO_IoU 0.502  val_ship_IoU 0.970  train_MACRO_IoU 0.532  train_ship_IoU 0.970  cov_MAE amodal 7.9  naive 8.0
+ep  65  loss 0.4842  val_MACRO_IoU 0.432  val_ship_IoU 0.968  train_MACRO_IoU 0.577  train_ship_IoU 0.969  cov_MAE amodal 7.9  naive 8.3
+ep  70  loss 0.4263  val_MACRO_IoU 0.484  val_ship_IoU 0.965  train_MACRO_IoU 0.539  train_ship_IoU 0.969  cov_MAE amodal 7.4  naive 7.3
+ep  75  loss 0.4786  val_MACRO_IoU 0.441  val_ship_IoU 0.951  train_MACRO_IoU 0.549  train_ship_IoU 0.966  cov_MAE amodal 7.3  naive 7.4
+ep  80  loss 0.4397  val_MACRO_IoU 0.499  val_ship_IoU 0.972  train_MACRO_IoU 0.603  train_ship_IoU 0.974  cov_MAE amodal 6.5  naive 6.5
+ep  85  loss 0.3925  val_MACRO_IoU 0.486  val_ship_IoU 0.963  train_MACRO_IoU 0.638  train_ship_IoU 0.974  cov_MAE amodal 6.9  naive 6.9
+ep  90  loss 0.4564  val_MACRO_IoU 0.329  val_ship_IoU 0.963  train_MACRO_IoU 0.557  train_ship_IoU 0.975  cov_MAE amodal 8.0  naive 8.1
+ep  95  loss 0.3775  val_MACRO_IoU 0.517  val_ship_IoU 0.941  train_MACRO_IoU 0.574  train_ship_IoU 0.966  cov_MAE amodal 7.6  naive 7.9
+ep 100  loss 0.3287  val_MACRO_IoU 0.489  val_ship_IoU 0.949  train_MACRO_IoU 0.644  train_ship_IoU 0.978  cov_MAE amodal 8.2  naive 8.2
+ep 105  loss 0.3727  val_MACRO_IoU 0.517  val_ship_IoU 0.971  train_MACRO_IoU 0.589  train_ship_IoU 0.975  cov_MAE amodal 6.4  naive 6.3
+ep 110  loss 0.3198  val_MACRO_IoU 0.508  val_ship_IoU 0.957  train_MACRO_IoU 0.624  train_ship_IoU 0.979  cov_MAE amodal 6.3  naive 6.3
+ep 115  loss 0.3128  val_MACRO_IoU 0.518  val_ship_IoU 0.949  train_MACRO_IoU 0.647  train_ship_IoU 0.971  cov_MAE amodal 6.3  naive 6.2
+ep 120  loss 0.2744  val_MACRO_IoU 0.426  val_ship_IoU 0.971  train_MACRO_IoU 0.673  train_ship_IoU 0.979  cov_MAE amodal 7.1  naive 7.0
+ep 125  loss 0.3008  val_MACRO_IoU 0.468  val_ship_IoU 0.967  train_MACRO_IoU 0.667  train_ship_IoU 0.975  cov_MAE amodal 6.4  naive 6.2
+ep 130  loss 0.2914  val_MACRO_IoU 0.521  val_ship_IoU 0.974  train_MACRO_IoU 0.633  train_ship_IoU 0.984  cov_MAE amodal 6.8  naive 6.7
+ep 135  loss 0.3418  val_MACRO_IoU 0.540  val_ship_IoU 0.962  train_MACRO_IoU 0.627  train_ship_IoU 0.977  cov_MAE amodal 5.6  naive 5.8
+ep 140  loss 0.2662  val_MACRO_IoU 0.557  val_ship_IoU 0.957  train_MACRO_IoU 0.675  train_ship_IoU 0.978  cov_MAE amodal 5.4  naive 5.4
+ep 145  loss 0.2438  val_MACRO_IoU 0.561  val_ship_IoU 0.968  train_MACRO_IoU 0.681  train_ship_IoU 0.984  cov_MAE amodal 5.3  naive 5.1
+ep 150  loss 0.2485  val_MACRO_IoU 0.567  val_ship_IoU 0.966  train_MACRO_IoU 0.675  train_ship_IoU 0.979  cov_MAE amodal 5.1  naive 5.0
+ep 155  loss 0.2293  val_MACRO_IoU 0.570  val_ship_IoU 0.970  train_MACRO_IoU 0.676  train_ship_IoU 0.981  cov_MAE amodal 5.0  naive 4.9
+ep 160  loss 0.2363  val_MACRO_IoU 0.547  val_ship_IoU 0.964  train_MACRO_IoU 0.675  train_ship_IoU 0.981  cov_MAE amodal 6.0  naive 5.9
+ep 165  loss 0.2602  val_MACRO_IoU 0.574  val_ship_IoU 0.967  train_MACRO_IoU 0.645  train_ship_IoU 0.979  cov_MAE amodal 5.6  naive 5.5
+ep 170  loss 0.2449  val_MACRO_IoU 0.577  val_ship_IoU 0.972  train_MACRO_IoU 0.687  train_ship_IoU 0.981  cov_MAE amodal 4.3  naive 4.3
+ep 175  loss 0.2485  val_MACRO_IoU 0.558  val_ship_IoU 0.979  train_MACRO_IoU 0.702  train_ship_IoU 0.984  cov_MAE amodal 5.1  naive 4.8
+ep 180  loss 0.2150  val_MACRO_IoU 0.565  val_ship_IoU 0.981  train_MACRO_IoU 0.703  train_ship_IoU 0.983  cov_MAE amodal 5.2  naive 5.1
+ep 185  loss 0.2052  val_MACRO_IoU 0.564  val_ship_IoU 0.979  train_MACRO_IoU 0.689  train_ship_IoU 0.984  cov_MAE amodal 4.9  naive 4.9
+ep 190  loss 0.2387  val_MACRO_IoU 0.557  val_ship_IoU 0.975  train_MACRO_IoU 0.685  train_ship_IoU 0.983  cov_MAE amodal 5.4  naive 5.4
+ep 195  loss 0.2030  val_MACRO_IoU 0.540  val_ship_IoU 0.978  train_MACRO_IoU 0.703  train_ship_IoU 0.986  cov_MAE amodal 5.4  naive 5.3
+ep 200  loss 0.2049  val_MACRO_IoU 0.536  val_ship_IoU 0.979  train_MACRO_IoU 0.696  train_ship_IoU 0.985  cov_MAE amodal 5.6  naive 5.4
+ep 205  loss 0.1918  val_MACRO_IoU 0.533  val_ship_IoU 0.980  train_MACRO_IoU 0.712  train_ship_IoU 0.986  cov_MAE amodal 5.5  naive 5.4
+ep 210  loss 0.2297  val_MACRO_IoU 0.545  val_ship_IoU 0.979  train_MACRO_IoU 0.709  train_ship_IoU 0.986  cov_MAE amodal 5.5  naive 5.4
+ep 215  loss 0.2040  val_MACRO_IoU 0.547  val_ship_IoU 0.979  train_MACRO_IoU 0.704  train_ship_IoU 0.985  cov_MAE amodal 5.3  naive 5.3
+ep 220  loss 0.1928  val_MACRO_IoU 0.543  val_ship_IoU 0.979  train_MACRO_IoU 0.698  train_ship_IoU 0.986  cov_MAE amodal 5.6  naive 5.4
+ep 225  loss 0.2333  val_MACRO_IoU 0.551  val_ship_IoU 0.980  train_MACRO_IoU 0.702  train_ship_IoU 0.986  cov_MAE amodal 5.1  naive 5.0
+ep 230  loss 0.1999  val_MACRO_IoU 0.547  val_ship_IoU 0.978  train_MACRO_IoU 0.708  train_ship_IoU 0.984  cov_MAE amodal 5.5  naive 5.3
+ep 235  loss 0.1914  val_MACRO_IoU 0.558  val_ship_IoU 0.978  train_MACRO_IoU 0.688  train_ship_IoU 0.983  cov_MAE amodal 5.4  naive 5.3
+ep 240  loss 0.1906  val_MACRO_IoU 0.551  val_ship_IoU 0.979  train_MACRO_IoU 0.709  train_ship_IoU 0.985  cov_MAE amodal 5.2  naive 5.1
+ep 245  loss 0.2126  val_MACRO_IoU 0.562  val_ship_IoU 0.978  train_MACRO_IoU 0.688  train_ship_IoU 0.984  cov_MAE amodal 5.2  naive 5.2
+ep 250  loss 0.1813  val_MACRO_IoU 0.551  val_ship_IoU 0.978  train_MACRO_IoU 0.706  train_ship_IoU 0.986  cov_MAE amodal 5.3  naive 5.1
+
+best VAL macro IoU 0.581 at epoch 163 (of 250)
+
+TEST (stratified, fold 4, ep 163)  MACRO_IoU 0.524  ship_IoU 0.983  cov_MAE amodal 2.92  naive 2.96
+  ^ report this once, as part of a mean +- sd over all folds.
+  ^ cov_MAE looks good when the model predicts almost nothing -- GT coverage
+    is ~0.2%. Never quote it without macro IoU beside it.
+TRAIN (fit, stratified, fold 4)  MACRO_IoU 0.682  ship_IoU 0.980  (train-test macro gap +0.158)
+  ^ DIAGNOSTIC only (fit quality, not generalisation) -- the gap to TEST flags overfitting; never quote train IoU as a result.
+wrote C:\Users\Peter\Documents\cv_project\data\ablation\heldout_curve_HSVc_f4.png
+wrote C:\Users\Peter\Documents\cv_project\data\ablation\test_predictions_HSVc_f4.png

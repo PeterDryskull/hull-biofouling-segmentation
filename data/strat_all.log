@@ -1,0 +1,30 @@
+﻿===== STRAT FOLD 0 start =====
+LOF/part-stratified split, fold 0 (near-dups pinned to train)
+  !! measures generalisation to new ships WITHIN surveyed conditions --
+     NOT comparable to the day-grouped numbers. Label it as its own result.
+  train  289 frames  131 macro  [6-03,6-04,6-14,6-15,6-16]
+  val     92 frames   42 macro  [6-03,6-04,6-14,6-15,6-16]
+  test    93 frames   40 macro  [6-03,6-04,6-14,6-15,6-16]
+  checkpointing on VAL macro IoU; TEST is scored once at the end.
+
+train NORM_MEAN (0.531, 0.486, 0.51)  pos_weight (0.291, 3.662)
+loss: region=dice a=0.5 b=0.5 g=1.0  per_image=True  macro_focus_p=0.0
+
+ep   1  loss 1.0564  val_MACRO_IoU 0.238  val_ship_IoU 0.803  cov_MAE amodal 26.0  naive 27.7
+ep   5  loss 0.7511  val_MACRO_IoU 0.336  val_ship_IoU 0.912  cov_MAE amodal 9.8  naive 12.3
+ep  10  loss 0.6611  val_MACRO_IoU 0.435  val_ship_IoU 0.951  cov_MAE amodal 7.3  naive 7.7
+ep  15  loss 0.6388  val_MACRO_IoU 0.506  val_ship_IoU 0.952  cov_MAE amodal 4.9  naive 5.1
+ep  20  loss 0.6013  val_MACRO_IoU 0.524  val_ship_IoU 0.949  cov_MAE amodal 4.7  naive 4.8
+ep  25  loss 0.6097  val_MACRO_IoU 0.485  val_ship_IoU 0.951  cov_MAE amodal 4.0  naive 4.1
+ep  30  loss 0.5788  val_MACRO_IoU 0.590  val_ship_IoU 0.957  cov_MAE amodal 3.4  naive 3.4
+ep  35  loss 0.5408  val_MACRO_IoU 0.541  val_ship_IoU 0.953  cov_MAE amodal 3.3  naive 3.3
+ep  40  loss 0.5288  val_MACRO_IoU 0.598  val_ship_IoU 0.923  cov_MAE amodal 2.5  naive 2.5
+ep  45  loss 0.5169  val_MACRO_IoU 0.580  val_ship_IoU 0.960  cov_MAE amodal 2.8  naive 2.9
+ep  50  loss 0.5308  val_MACRO_IoU 0.602  val_ship_IoU 0.943  cov_MAE amodal 3.0  naive 3.0
+ep  55  loss 0.5126  val_MACRO_IoU 0.520  val_ship_IoU 0.964  cov_MAE amodal 3.8  naive 3.9
+ep  60  loss 0.4967  val_MACRO_IoU 0.606  val_ship_IoU 0.967  cov_MAE amodal 2.9  naive 3.0
+ep  65  loss 0.4526  val_MACRO_IoU 0.590  val_ship_IoU 0.958  cov_MAE amodal 2.7  naive 2.8
+ep  70  loss 0.4540  val_MACRO_IoU 0.590  val_ship_IoU 0.953  cov_MAE amodal 2.6  naive 2.6
+ep  75  loss 0.3602  val_MACRO_IoU 0.533  val_ship_IoU 0.962  cov_MAE amodal 3.1  naive 3.2
+ep  80  loss 0.3837  val_MACRO_IoU 0.552  val_ship_IoU 0.943  cov_MAE amodal 3.7  naive 3.8
+ep  85  loss 0.3171  val_MACRO_IoU 0.593  val_ship_IoU 0.968  cov_MAE amodal 3.4  naive 3.4

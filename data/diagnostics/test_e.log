@@ -1,0 +1,45 @@
+Test E: memorising 12 macro-bearing frames (macro px 546..281021), 400 epochs, no aug / no WD.
+
+--- REAL labels ---
+  [real] ep    1  loss 1.0233  in-sample macro 0.054  ship 0.948
+  [real] ep   25  loss 0.1196  in-sample macro 0.861  ship 0.981
+  [real] ep   50  loss 0.0575  in-sample macro 0.859  ship 0.991
+  [real] ep   75  loss 0.0328  in-sample macro 0.914  ship 0.996
+  [real] ep  100  loss 0.0205  in-sample macro 0.921  ship 0.995
+  [real] ep  125  loss 0.0135  in-sample macro 0.891  ship 0.996
+  [real] ep  150  loss 0.0105  in-sample macro 0.915  ship 0.996
+  [real] ep  175  loss 0.0079  in-sample macro 0.921  ship 0.996
+  [real] ep  200  loss 0.0064  in-sample macro 0.922  ship 0.996
+  [real] ep  225  loss 0.0054  in-sample macro 0.899  ship 0.995
+  [real] ep  250  loss 0.0056  in-sample macro 0.919  ship 0.994
+  [real] ep  275  loss 0.0040  in-sample macro 0.909  ship 0.995
+  [real] ep  300  loss 0.0035  in-sample macro 0.912  ship 0.996
+  [real] ep  325  loss 0.0031  in-sample macro 0.926  ship 0.994
+  [real] ep  350  loss 0.0029  in-sample macro 0.905  ship 0.993
+  [real] ep  375  loss 0.0029  in-sample macro 0.900  ship 0.994
+  [real] ep  400  loss 0.2824  in-sample macro 0.448  ship 0.964
+
+--- CONTROL: macro masks rolled onto other images ---
+  [ctrl] ep    1  loss 1.1133  in-sample macro 0.189  ship 0.000
+  [ctrl] ep   25  loss 0.1989  in-sample macro 0.830  ship 0.988
+  [ctrl] ep   50  loss 0.0850  in-sample macro 0.923  ship 0.988
+  [ctrl] ep   75  loss 0.0469  in-sample macro 0.954  ship 0.995
+  [ctrl] ep  100  loss 0.0256  in-sample macro 0.971  ship 0.997
+  [ctrl] ep  125  loss 0.0170  in-sample macro 0.981  ship 0.995
+  [ctrl] ep  150  loss 0.0120  in-sample macro 0.986  ship 0.995
+  [ctrl] ep  175  loss 0.0092  in-sample macro 0.986  ship 0.993
+  [ctrl] ep  200  loss 0.0075  in-sample macro 0.989  ship 0.994
+  [ctrl] ep  225  loss 0.0064  in-sample macro 0.987  ship 0.993
+  [ctrl] ep  250  loss 0.0052  in-sample macro 0.989  ship 0.994
+  [ctrl] ep  275  loss 0.0050  in-sample macro 0.990  ship 0.995
+  [ctrl] ep  300  loss 0.0041  in-sample macro 0.990  ship 0.994
+  [ctrl] ep  325  loss 0.0038  in-sample macro 0.991  ship 0.996
+  [ctrl] ep  350  loss 0.0033  in-sample macro 0.990  ship 0.994
+  [ctrl] ep  375  loss 0.0032  in-sample macro 0.990  ship 0.994
+  [ctrl] ep  400  loss 0.0029  in-sample macro 0.991  ship 0.995
+
+=== Test E summary ===
+  best in-sample macro IoU  --  REAL 0.926   CONTROL 0.991
+  reading: control high & real low => contradiction; both low => resolution;
+           both high => no structural ceiling (blame aug/reg/generalisation).
+wrote C:\Users\Peter\Documents\cv_project\data\diagnostics\test_e_overfit.png
